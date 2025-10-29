@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratório Itaesbra</title>
+    <link rel="stylesheet" href="formulario.css">
+
+</head>
+
+<body>
+  <div>
+    <br>
+    <h1 id="titulo">Formulário de solicitação de Testes e inspeções laboratoriais</h1>
+    <p id="subtitulo">Use este formulário para pedir a realização de testes no laboratório.</p>
+    <br>
+  </div>
+
+  <form>
+
+    <fieldset class="grupo">
+      <legend><strong>Solicitação</strong></legend>
+      <div>
+        <label for="data"><strong>Data:</strong></label>
+        <input type="date" name="data" id="Data" required>
+        <br>
+      </div >
+    </fieldset>
+
+
+    <fieldset class="grupo">
+      <legend><strong>Nome</strong></legend>
+      <div>
+        <label for="solicitante"><strong>Solicitante:</strong></label>
+        <input type="text" name="Nome " id="Nome" required>
+        <br>
+      </div >
+    </fieldset>
+
+
+    <div>
+      <br>
+      <label><strong>Setor solicitante</strong></label>
+      <label>
+        <br>
+        <input type="radio" name="setor" value="Qualidade" checked>Qualidade
+      </label><br>
+
+      <label>
+        <input type="radio" name="setor" value="Engenharia">Engenharia
+      </label><br>
+
+       <label>
+        <input type="radio" name="setor" value="Produção">Produção
+      </label><br>
+
+      <label>
+        <input type="radio" name="setor" value="Externo">Externo
+      </label><br>
+    </div>
+
+    <div>
+      <br>
+      <label><Strong>Descrição do Teste / Inspeção:</Strong></label>
+      <select id="teste">
+        <option selected disabled value="">Selecione</option>
+        <option value="">Metalografia</option>
+        <option value="">Tração e compressão</option>
+        <option value="">Compressão</option>
+        <option value="">Redução de expessura</option>
+        <option value="">Ultrassom</option>
+        <option value="">Dureza</option>
+        <option value="">Matéria prima</option>
+      </select>
+    </div>
+
+
+    <div>
+      <br>
+      <label><strong>Nome/parte Number - peça ou material:</strong></label>
+      <select id="peça">
+        <option selected disabled value="">Selecione</option>
+        <option value="">534949730 - SUPORTE DO TANQUE CPL - 598</option>
+        <option value="">521820950 - SUPORTE DO TANQUE CPL - 226</option>
+        <option value="">522300520 - REFORÇO DA TRAVA DO CAPÔ - 291</option>
+        <option value="">521432780 - REFORÇO DA TRAVA DO CAPÔ - 226</option>
+        <option value="">534909990 - SUPORTE BARRA ESTABILIZADORA - 598</option>
+        <option value="">534903350 - CALÇO 01 DA LONGARINA LE - 598</option>
+        <option value="">534903360 - CALÇO 01 DA LONGARINA LD - 598</option>
+        <option value="">534895400 - CALÇO 02 DA LONGARINA LD - 598</option>
+        <option value="">534895950 - CALÇO 02 DA LONGARINA LE - 598</option>
+        <option value="">534895300 - CALÇO 03 DA LONGARINA LD - 598</option>
+        <option value="">534895930 - CALÇO 03 DA LONGARINA LE - 598</option>  
+        <option value="">534895180 - PONTE DE LIGAÇÃO LD CONJ.TRANSVERSAL - 598</option>
+        <option value="">534895160 - PONTE DE LIGAÇÃO LE CONJ.TRANSVERSAL - 598</option>
+        <option value="">533318920 - BICO DE PATO LE - 598/551</option>
+        <option value="">533318900 - BICO DE PATO LD - 598/551</option>
+        <option value="">534301960 - TOMADA - 598/551</option>
+        <option value="">531109730 - ROSQUEADEIRA - 598/551</option>
+        <option value="">53489520 - LONGHERONE LD - 598/551</option>
+        <option value="">53489572 - LONGHERONE LE - 598/551</option>
+        <option value="">53489448 - SIDE SILL LE - 598/551</option>
+        <option value="">53489451 - SIDE SILL LD - 598/551</option>
+        <option value="">53489671 - CHIFRINHO- 598</option>
+        <option value="">53489514 - BUCHINHA - 598</option>
+        <option value="">533207750 - MACAQUINHO LD - 551</option>
+        <option value="">534895820 - CINTA LE - 598</option>
+        <option value="">534895810 - CINTA LD - 598</option>
+        <option value="">53490109 - GAIVOTA LE - 598</option>
+        <option value="">534899980 - GAIVOTA LD - 598</option>
+        <option value="">533770610 - SUPORTE DA PORTA ( prisma ) - 598/551</option>
+        <option value="">534371170 - SUPORTE CS (JBL) - 598/551</option>
+        <option value="">519663990 - ÂNCORA PONTOS LATERAIS - 291</option>
+        <option value="">519663990 - ÂNCORA - 291</option>
+        <option value="">533272410 - SUPORTE DIREITO DO CAPÔ- 291</option>
+        <option value="">534981060 - KUKÃO LE - 598</option>
+        <option value="">534981050 - KUKÃO LD - 598</option>
+        <option value="">534164540 - KUKÃO LD - 551 </option>
+        <option value="">534164550 - KUKÃO LE - 551</option>
+        <option value="">534895020 - TELHA - 598</option>
+        <option value="">Outro</option>
+      </select>
+    </div>
+
+
+    <div>
+      <br>
+      <label><strong>Qual outra peça?</strong></label>
+      <textarea row="10" style="width: 26em" id="outra peca" name="outra peca"></textarea>
+    </div>
+
+
+    <div>
+      <br>
+      <label><strong>N do rastro:</strong></label>
+      <textarea row="10" style="width: 26em" id="rastro" name="rastro"></textarea>
+    </div>
+
+
+    <div>
+      <br>
+      <label><strong>Quantidade:</strong></label>
+      <textarea row="10" style="width: 26em" id="quantidade" name="quantidade"></textarea>
+    </div>
+
+
+     <div>
+      <br>
+      <label><strong>Observações:</strong></label>
+      <textarea row="50" style="width: 26em" id="obs" name="obs"></textarea>
+      <br>
+    </div>
+
+
+    <button class="botao" type="submit">Concluído</button>
+
+
+
+
+
+
+  </form>
+   
+    
+</body>
+</html>

@@ -1,0 +1,173 @@
+
+
+
+#titulo,
+#subtitulo {
+  text-align: center;
+}
+* { box-sizing: border-box; }
+html,body { height: 100%; margin: 0; font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color: #1f2937; background: #f4f6f8; }
+
+/* --- Container principal --- */
+form {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  padding: 22px;
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+
+
+/* --- Cabeçalhos --- */
+#titulo {
+  font-size: 1.35rem;
+  margin: 0 0 6px;
+  color: #0f1724;
+  letter-spacing: -0.2px;
+}
+#subtitulo {
+  margin: 0 0 14px;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+/* --- Fieldset / legend --- */
+fieldset.grupo {
+  border: 1px dashed #e2eef7;
+  padding: 14px;
+  border-radius: 8px;
+  margin-bottom: 14px;
+  background: #ffffff;
+}
+fieldset.grupo legend { font-weight: 600; color: #0b2540; }
+
+/* --- Layout simples para blocos --- */
+div + div { margin-top: 10px; }
+
+/* --- Labels e controles --- */
+label { display: block; font-size: 0.95rem; color: #102030; margin-bottom: 6px; }
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #d1e3ee;
+  background: #fbfeff;
+  outline: none;
+  font-size: 0.95rem;
+  transition: box-shadow .15s ease, border-color .15s ease;
+}
+input[type="text"]:focus,
+input[type="date"]:focus,
+select:focus,
+textarea:focus {
+  border-color: #7fb3d6;
+  box-shadow: 0 4px 10px rgba(31,99,153,0.08);
+}
+
+/* --- Radios estilizados (apenas CSS) --- */
+.radio-group { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.radio {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  user-select: none;
+  border: 1px solid transparent;
+  transition: background .12s ease, border-color .12s ease, transform .08s ease;
+}
+.radio input[type="radio"] {
+  /* esconder o rádio nativo, mantendo acessibilidade */
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  border: 2px solid #b8cdd9;
+  display: inline-block;
+  position: relative;
+  margin: 0;
+  flex: 0 0 auto;
+}
+/* indicador interno */
+.radio input[type="radio"]::after {
+  content: "";
+  display: block;
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform .12s ease;
+  margin: 0.5px;
+  background: linear-gradient(180deg,#0b6fb0,#044f89);
+}
+
+/* quando checked */
+.radio input[type="radio"]:checked {
+  border-color: #0b6fb0;
+  box-shadow: 0 2px 6px rgba(11,111,176,0.12) inset;
+}
+.radio input[type="radio"]:checked::after { transform: scale(1); }
+
+/* estilo do rótulo ao redor */
+.radio span {
+  font-size: 0.95rem;
+  color: #0b2540;
+}
+
+/* hover / foco */
+.radio:hover { transform: translateY(-1px); border-color: #d6eaf6; background: #f8fbfd; }
+.radio input[type="radio"]:focus { outline: 3px solid rgba(11,111,176,0.12); }
+
+/* agrupador para usar no HTML:
+   <div class="radio-group">
+     <label class="radio"><input type="radio" name="setor"...><span>Qualidade</span></label>
+     ...
+   </div>
+*/
+
+/* --- Selects com largura controlada --- */
+select { -webkit-appearance: none; appearance: none; background-image: linear-gradient(45deg, transparent 50%, #7fb3d6 50%), linear-gradient(135deg, #7fb3d6 50%, transparent 50%); background-position: calc(100% - 18px) calc(1em + 2px), calc(100% - 13px) calc(1em + 2px); background-size: 6px 6px, 6px 6px; background-repeat: no-repeat; }
+
+/* --- Textareas --- */
+textarea { min-height: 78px; resize: vertical; }
+
+/* --- Rastro / numeração / campos pequenos --- */
+.small { max-width: 220px; display: inline-block; }
+
+/* --- Observações --- */
+#obs { min-height: 110px; }
+
+/* --- Botão --- */
+button.botao {
+  display: inline-block;
+  background: linear-gradient(180deg,#0073b8,#005b93);
+  color: #fff;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(4,79,137,0.12);
+}
+button.botao:active { transform: translateY(1px); }
+button.botao:focus { outline: 3px solid rgba(0,115,184,0.14); }
+
+/* --- Ajuda / nota --- */
+.note {
+  font-size: 0.85rem;
+  color: #4b5563;
+  margin-top: 8px;
+}
+
+/* --- Responsividade --- */
+@media (max-width: 720px) {
+  form { padding: 14px; margin: 18px; }
+  .radio-group { gap: 8px; }
+  .radio { padding: 8px; }
+}
